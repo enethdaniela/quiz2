@@ -1,0 +1,87 @@
+A1. correcto
+A2. 
+- mi respuesta: en blanco
+- correccion: se usa paso por valor cuando solo necesirto el dato para operar y no quiero modificar la variable. El paso por referencia se usa cuando necesito moficar la variable original o para evitar crear copias.
+
+A3. 
+Correcto
+
+B1. correcto
+B2. correcto
+B3. Incorrecto. Correccion: se puede usar return en una function void, como secuencia de escape (para salir anticipadamente de la function).
+B4. correcto
+B5. Correcto
+B6. incorrecto (en blanco). Correccion: b
+B7. correcto
+B8. correcto
+B9. correcto
+B10. correcto
+
+C1.
+a) correcto
+b) correcto
+c) incorrecto. Correccion: void duplicar(int &x). debi usar paso por referencia para modificar directamente en la function. Mi cambio de retorno de void a int, no funciona si no capuro el retorno en el main.
+
+C2.
+a) correcto
+b) incorrecto (en blanco). Correccion: c++ realia una promocion entera automatica. char se convierte en su valor numero ASCII y por eso llama a la version void mostrar(int n).
+
+C3. 
+a) correcto
+b) correcto
+c) incorrecto (en blanco). Correccion: 
+	misterio(4) = 4 + misterio(3)   
+	misterio(3) = 3 + misterio(2)   
+	misterio(2) = 2 + misterio(1)   
+	misterio(1) = 1 + misterio(0)   
+	misterio(0) = 0 (Caso base)
+
+	resolviendo hacia atras: 
+		1+0 = 1  
+		2+1 = 3  
+		3+3 = 6
+		4+6 = 10
+		resultado: 10
+
+D1. correcto
+D2. parcialmente correcto. Correcion: cometi un error de sintaxis (parentesis mal colocado), deberia ser: *precio = *precio + ((*precio * porcentaje) / 100. Nota: podia usar referencias para hacerlo mas facil.
+D3. correcto
+
+E1. parcialmente correcto. 
+-Errores: 1) olvide cerrar las llaves al final de bloque de mayor. 
+	  2) use > y <, cuando debi usar >= y <=. 
+	  3). use 3 ifs cuando podia simplificar y realizar menos comparaciones si usaba un if, else if y finalmente else.
+-correccion:
+	if (a >= b && a >= c) mayor = a;
+	else if (b >= a && b >= c) mayor = b;
+	else mayor = c;
+
+	if (a <= b && a <= c) menor = a;
+	else if (b <= a && b <= c) menor = b;
+	else menor = c;	
+
+	promedio = (a + b + c) / 3.0;
+
+E2. parcialmente correcto.
+-errores: 1) coloque que un numero elevado a la 0 es igual a 0. cuando en realidad es igual a 1.
+	  2) no cerre las llaves del if en la funcion potencia.
+	  3) no cerre las comillas en el cout en el main.
+-correccion:
+	int potencia(int base, int exponente) {
+    if (exponente == 0) {
+        return 1; // Todo número a la 0 es 1
+    }
+    return base * potencia(base, exponente - 1);
+}
+
+int main() {
+    int base, exponente, resultado;
+    cin >> base >> exponente;
+    resultado = potencia(base, exponente);
+    cout << base << " elevado a la " << exponente << " = " << resultado << '\n';
+    return 0;
+}
+
+
+
+			
